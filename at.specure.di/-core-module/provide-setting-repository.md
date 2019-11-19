@@ -1,0 +1,5 @@
+[core](../../index.md) / [at.specure.di](../index.md) / [CoreModule](index.md) / [provideSettingRepository](./provide-setting-repository.md)
+
+# provideSettingRepository
+
+`@Provides fun provideSettingRepository(controlServerClient: <ERROR CLASS>, clientUUID: `[`ClientUUID`](../../at.specure.data/-client-u-u-i-d/index.md)`, controlServerSettings: `[`ControlServerSettings`](../../at.specure.data/-control-server-settings/index.md)`, mapServerSettings: `[`MapServerSettings`](../../at.specure.data/-map-server-settings/index.md)`, termsAndConditions: `[`TermsAndConditions`](../../at.specure.data/-terms-and-conditions/index.md)`, historyFilterOptions: `[`HistoryFilterOptions`](../../at.specure.data/-history-filter-options/index.md)`): `[`SettingsRepository`](../../at.specure.repository/-settings-repository/index.md)

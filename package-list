@@ -1,0 +1,30 @@
+$dokka.format:gfm
+$dokka.linkExtension:md
+$dokka.location:at.specure.util$copyToClipboard(android.content.Context, kotlin.String)at.specure.util/android.content.-context/copy-to-clipboard.md
+$dokka.location:at.specure.util$id(android.net.Network)at.specure.util/android.net.-network/id.md
+$dokka.location:at.specure.util$isCoarseLocationPermitted(android.content.Context)at.specure.util/android.content.-context/is-coarse-location-permitted.md
+$dokka.location:at.specure.util$isReadPhoneStatePermitted(android.content.Context)at.specure.util/android.content.-context/is-read-phone-state-permitted.md
+$dokka.location:at.specure.util$openAppSettings(android.content.Context)at.specure.util/android.content.-context/open-app-settings.md
+$dokka.location:at.specure.util$synchronizedForEach(kotlin.collections.Iterable((at.specure.util.synchronizedForEach.T)), kotlin.Function1((at.specure.util.synchronizedForEach.T, kotlin.Unit)))at.specure.util/kotlin.collections.-iterable/synchronized-for-each.md
+at.specure.config
+at.specure.data
+at.specure.database
+at.specure.database.dao
+at.specure.database.entity
+at.specure.di
+at.specure.info
+at.specure.info.band
+at.specure.info.cell
+at.specure.info.connectivity
+at.specure.info.ip
+at.specure.info.network
+at.specure.info.strength
+at.specure.info.wifi
+at.specure.location
+at.specure.measurement
+at.specure.repository
+at.specure.test
+at.specure.util
+at.specure.util.permission
+at.specure.worker
+at.specure.worker.request

@@ -1,0 +1,57 @@
+[core](../../index.md) / [at.specure.database.entity](../index.md) / [Test](./index.md)
+
+# Test
+
+`data class Test`
+
+### Constructors
+
+| Name | Summary |
+|---|---|
+| [&lt;init&gt;](-init-.md) | `Test(testUUID: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, testToken: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, testPortRemote: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, testDownloadedBytes: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?, testUploadedBytes: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?, testTotalDownloadedBytes: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?, testTotalUploadedBytes: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?, testEncryption: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, testIPLocal: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, testIPServer: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, testDownloadPhaseDurationNs: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?, testUploadPhaseDurationNs: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?, testThreadNumber: `[`Int`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)`?, testDownloadSpeedKb: `[`Int`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)`?, testUploadSpeedKb: `[`Int`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)`?, testPingShortestNs: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?, testDownloadedBytesOnInterfaceKb: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?, testUploadedBytesOnInterfaceKb: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?, testDownloadedBytesOnDownloadInterfaceKb: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?, testUploadedBytesOnDownloadInterfaceKb: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?, testDownloadedBytesOnUploadInterfaceKb: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?, testUploadedBytesOnUploadInterfaceKb: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?, timeDownloadOffsetNs: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?, timeUploadOffsetNs: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?, testState: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, networkType: `[`Int`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)`?, wifiSupplicantState: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, wifiSupplicantDetailedState: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, wifiSsid: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, wifiBssid: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, wifiNetworkId: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, telNetworkOperatorName: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, telNetworkOperator: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, telNetworkIsRoaming: `[`Boolean`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html)`?, telNetworkCountry: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, telNetworkSimOperatorName: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, telNetworkSimOperator: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, telNetworkSimCountry: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, telPhoneType: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, telDataState: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?, telApn: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?)` |
+
+### Properties
+
+| Name | Summary |
+|---|---|
+| [networkType](network-type.md) | `val networkType: `[`Int`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)`?` |
+| [telApn](tel-apn.md) | `val telApn: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [telDataState](tel-data-state.md) | `val telDataState: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [telNetworkCountry](tel-network-country.md) | `val telNetworkCountry: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [telNetworkIsRoaming](tel-network-is-roaming.md) | `val telNetworkIsRoaming: `[`Boolean`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html)`?` |
+| [telNetworkOperator](tel-network-operator.md) | `val telNetworkOperator: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [telNetworkOperatorName](tel-network-operator-name.md) | `val telNetworkOperatorName: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [telNetworkSimCountry](tel-network-sim-country.md) | `val telNetworkSimCountry: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [telNetworkSimOperator](tel-network-sim-operator.md) | `val telNetworkSimOperator: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [telNetworkSimOperatorName](tel-network-sim-operator-name.md) | `val telNetworkSimOperatorName: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [telPhoneType](tel-phone-type.md) | `val telPhoneType: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [testDownloadedBytes](test-downloaded-bytes.md) | `val testDownloadedBytes: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?` |
+| [testDownloadedBytesOnDownloadInterfaceKb](test-downloaded-bytes-on-download-interface-kb.md) | `val testDownloadedBytesOnDownloadInterfaceKb: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?` |
+| [testDownloadedBytesOnInterfaceKb](test-downloaded-bytes-on-interface-kb.md) | `val testDownloadedBytesOnInterfaceKb: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?` |
+| [testDownloadedBytesOnUploadInterfaceKb](test-downloaded-bytes-on-upload-interface-kb.md) | `val testDownloadedBytesOnUploadInterfaceKb: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?` |
+| [testDownloadPhaseDurationNs](test-download-phase-duration-ns.md) | `val testDownloadPhaseDurationNs: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?` |
+| [testDownloadSpeedKb](test-download-speed-kb.md) | `val testDownloadSpeedKb: `[`Int`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)`?` |
+| [testEncryption](test-encryption.md) | `val testEncryption: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [testIPLocal](test-i-p-local.md) | `val testIPLocal: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [testIPServer](test-i-p-server.md) | `val testIPServer: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [testPingShortestNs](test-ping-shortest-ns.md) | `val testPingShortestNs: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?` |
+| [testPortRemote](test-port-remote.md) | `val testPortRemote: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [testState](test-state.md) | `val testState: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [testThreadNumber](test-thread-number.md) | `val testThreadNumber: `[`Int`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)`?` |
+| [testToken](test-token.md) | `val testToken: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [testTotalDownloadedBytes](test-total-downloaded-bytes.md) | `val testTotalDownloadedBytes: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?` |
+| [testTotalUploadedBytes](test-total-uploaded-bytes.md) | `val testTotalUploadedBytes: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?` |
+| [testUploadedBytes](test-uploaded-bytes.md) | `val testUploadedBytes: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?` |
+| [testUploadedBytesOnDownloadInterfaceKb](test-uploaded-bytes-on-download-interface-kb.md) | `val testUploadedBytesOnDownloadInterfaceKb: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?` |
+| [testUploadedBytesOnInterfaceKb](test-uploaded-bytes-on-interface-kb.md) | `val testUploadedBytesOnInterfaceKb: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?` |
+| [testUploadedBytesOnUploadInterfaceKb](test-uploaded-bytes-on-upload-interface-kb.md) | `val testUploadedBytesOnUploadInterfaceKb: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?` |
+| [testUploadPhaseDurationNs](test-upload-phase-duration-ns.md) | `val testUploadPhaseDurationNs: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?` |
+| [testUploadSpeedKb](test-upload-speed-kb.md) | `val testUploadSpeedKb: `[`Int`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)`?` |
+| [testUUID](test-u-u-i-d.md) | `val testUUID: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [timeDownloadOffsetNs](time-download-offset-ns.md) | `val timeDownloadOffsetNs: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?` |
+| [timeUploadOffsetNs](time-upload-offset-ns.md) | `val timeUploadOffsetNs: `[`Long`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)`?` |
+| [wifiBssid](wifi-bssid.md) | `val wifiBssid: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [wifiNetworkId](wifi-network-id.md) | `val wifiNetworkId: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [wifiSsid](wifi-ssid.md) | `val wifiSsid: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [wifiSupplicantDetailedState](wifi-supplicant-detailed-state.md) | `val wifiSupplicantDetailedState: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |
+| [wifiSupplicantState](wifi-supplicant-state.md) | `val wifiSupplicantState: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`?` |

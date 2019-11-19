@@ -1,0 +1,5 @@
+[core](../../index.md) / [at.specure.di](../index.md) / [CoreModule](index.md) / [provideCellInfoWatcher](./provide-cell-info-watcher.md)
+
+# provideCellInfoWatcher
+
+`@Provides @Singleton fun provideCellInfoWatcher(telephonyManager: `[`TelephonyManager`](https://developer.android.com/reference/android/telephony/TelephonyManager.html)`, subscriptionManager: `[`SubscriptionManager`](https://developer.android.com/reference/android/telephony/SubscriptionManager.html)`, locationAccess: `[`LocationAccess`](../../at.specure.util.permission/-location-access/index.md)`, phoneStateAccess: `[`PhoneStateAccess`](../../at.specure.util.permission/-phone-state-access/index.md)`, connectivityManager: `[`ConnectivityManager`](https://developer.android.com/reference/android/net/ConnectivityManager.html)`): `[`CellInfoWatcher`](../../at.specure.info.cell/-cell-info-watcher/index.md)
